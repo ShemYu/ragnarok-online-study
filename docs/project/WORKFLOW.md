@@ -4,6 +4,10 @@
 
 Read root [AGENTS.md](../../AGENTS.md), [Status](STATUS.md), [Goal](GOAL.md), the assigned [task](TASKS.md) and its [phase](PHASES.md). Verify branch, base commit and working-tree ownership. Read the task's linked evidence, not every historical transcript. If the task lacks acceptance criteria or inputs, ask the coordinator before mutating anything.
 
+**Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
+work** and the older pause and goal states below are historical. One agent
+handles each task; the paired protocol below applies only to risky changes.
+
 Check the current execution/pause state before starting. At the2026-10-25
 handoff the game goal is paused; documentation cleanup, conservative source
 lint/trim and the requested feature-branch commit/push are authorized. Preserve
@@ -43,6 +47,12 @@ before changing the implementation or asking the user to choose a new strategy.
   unless changed inputs, failures or unresolved concerns require it.
 
 ## Paired Claude/Grok task protocol
+
+**Since 2026-11-26 this protocol applies only to risky changes:** anything that
+writes saves or the database, installs into the personal world, or cannot be
+undone with Git. Other tasks use one agent and the coordinator's own check.
+The Kimi and Muse pilots are closed. The rest of this section is the original
+protocol, kept for those risky changes and for reading earlier records.
 
 Every task uses an independent Claude candidate and Grok candidate. This compares performance on that task type; no blanket model winner is assumed.
 

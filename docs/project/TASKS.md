@@ -1,5 +1,10 @@
 # Unfinished task board
 
+**Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
+work.** The rows below are milestone 2 work unless a play bug needs them
+sooner. The T10.010.004–007 chain continues as refocus item R7. New tasks go
+into GitHub issues once refocus R5 is done.
+
 Updated: 2026-11-05 JST. Owner: coordinator unless explicitly dispatched.
 **The active goal resumes the seven expert-audit tasks.** Historical
 `in_progress` rows are unfinished dispositions, not evidence of a live worker.

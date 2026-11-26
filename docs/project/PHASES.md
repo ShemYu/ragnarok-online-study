@@ -1,5 +1,10 @@
 # Supervisory phases and end-user gates
 
+**Since 2026-11-26** milestone 1 is playing what exists, and it is accepted when
+the user plays, relaunches and keeps their progress (see the
+[refocus plan](REFOCUS-2026-11-26.md)). The P2–P4 gates below now apply to
+milestone 2. Pairs are needed only for risky changes.
+
 Read [Goal](GOAL.md), [Tasks](TASKS.md), [Workflow](WORKFLOW.md) and [Status](STATUS.md) together. These are staged evidence gates, not a claim that the entire goal already works.
 
 The2026-10-25 pause is historical; the active2026-11-04 goal resumes the seven
@@ -7,7 +12,7 @@ expert-audit tasks. The [active task board](TASKS.md)
 contains unfinished work; [History](HISTORY.md) preserves completed scoped
 records and pending user acceptance. The phase requirements below are unchanged.
 
-Every task gets paired Claude/Grok candidate work and coordinator verification. The coordinator updates the evidence and task state before offering a phase to the user. The user accepts the experience; a technical pass cannot stand in for that acceptance.
+Every task gets coordinator verification, and risky changes also get paired Claude/Grok candidates (since 2026-11-26; earlier tasks were all paired). The coordinator updates the evidence and task state before offering a phase to the user. The user accepts the experience; a technical pass cannot stand in for that acceptance.
 
 The user-requested Kimi shadow pilot covers1–3 suitable tasks under the same
 [workflow and scorecard](WORKFLOW.md#paired-claudegrok-task-protocol), alongside

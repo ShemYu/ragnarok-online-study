@@ -1,277 +1,68 @@
-# Current status — paused at user request
+# Current status — milestone 1: play what exists
 
-Updated: 2026-11-05 JST. Owner: coordinating Codex.
+Updated: 2026-11-26 JST.
 
-**Paused at the user's2026-11-05 request to save a checkpoint for later.**
-No new testing or worker dispatch until the user resumes. Root owns serial
-runtime verification. Start with the [resume checkpoint](reviews/2026-11-05-resume-checkpoint.md).
-The goal remains the full Modern/Renewal game on this Mac: maps, monsters,
-ordinary story/quests, persistent progress and Traditional Chinese throughout.
-Functionality comes first; keep existing Chinese overlays enabled. Party-only
-activities and solo adaptations remain later-phase work. The exact episode
-and complete world/story coverage are unverified. See [Goal](GOAL.md).
+**The goal is split into two milestones** (user decision, 2026-11-26). This
+replaces the 2026-11-05 pause.
 
-**Only 3/7 audit tasks are `self_verified` and integrated:**
+- **Milestone 1** is playing what already exists. Ragnarok Offline v1.6.3 runs
+  in Renewal mode, with the content its rAthena server implements and the
+  Chinese overlays already installed. Only bugs found during play get fixed.
+- **Milestone 2** fills the gaps toward the unchanged full-game goal: the
+  missing story chains, the 82 resource gaps and full Traditional Chinese.
+- The legacy Godot/Character Lab/character-workflow line is pruned to archive
+  tags.
 
-- [T00.006 safe verification](reviews/2026-11-04-T00.006-root.md).
-- [T06.005.001 provisional coverage ledger](reviews/2026-11-04-T06.005.001-root.md).
-- [T10.010.003 native source preparation/build recipe](reviews/2026-11-04-T10.010.003-root.md).
+The [refocus plan](REFOCUS-2026-11-26.md) holds the checklist, the expected
+result for each step and the progress log. [Goal](GOAL.md) records the
+decision.
 
-These scoped source/tooling completions do not close the four runtime audit
-tasks below. The [task board](TASKS.md) has **41 unfinished rows**. The parent
-ledger remains **4/14 checkpoints qualified**: one accepted and three ready
-for user review, with **82 resource gaps open**. These are separate ledgers,
-not percentages of playable content, translation or remaining effort.
+## Where things stand
 
-## Current action — DB qualification before integrated items
+- **The game is playable.** The installed app has verified ordinary combat,
+  loot, portals, save/re-entry, full relaunch and A/B recovery in tested
+  scenarios. The user's personal Assassin playtest finished on 2026-10-25, with
+  every character offline and saved. That day's whole-world backup passed
+  inspection. Take a fresh backup before the next session (refocus R6).
+- **Chinese.** The existing overlays stay enabled. Item and skill names, the
+  Carocc pilot and the Navigation/Quest UI are verified within their scope.
+  Full game text and real macOS input belong to milestone 2.
+- **Custom story (milestone 2).** The 0.3.2 Chapter 1 story source is
+  integrated at `3931f8f` but not built. It needs a native rAthena build with a
+  new builtin, and no compiler is installed yet (refocus R7). Its release gate
+  (`efa9af82`) and reward/save analysis (`a75eeb2e`) are integrated as source
+  only.
+- **Ledgers, unchanged.** There are 41 open rows in [Tasks](TASKS.md), 4/14
+  parent checkpoints, 82 open resource gaps and 89 `ready_for_user` records
+  waiting for the user's decision (refocus R4). These are not percentages of
+  playable content.
 
-**On resume:** finish the full launcher-coverage map and qualify remaining
-required controls. The repaired C3/C6 native-positive baseline now passes in
-1.067seconds with natural driver exit0, no errors/unresolved inventory and
-unchanged source pins. The old run remains unresolved; its idle driver was
-separately collected after reviewed cleanup. Then capture
-independent full definitions and exact per-table row counts under quiescence,
-plus a same-state supported app-stamped backup. Qualify the
-full SQL codec/oracle and input-byte gates, then isolated backup/restore and
-S0–S4 once the same-PID launcher is selected and verified. The direct discovery
-dump has no app stamp; do not synthesize one or infer independent counts from
-its INSERT lines. The codec has not been called on it. Timestamp compatibility
-is repaired and selected; next qualify the actual SHOW CREATE transport and
-new versioned capture gate. See
-[Root's prerequisite findings](reviews/2026-11-05-T10.010.004-full-catalog-root.md).
+## Next actions
 
-**Actual DB discovery is now Root-qualified.** Candidate8's one-use phase3
-settles in35.936456seconds, controller exit0, empty stderr and no outer custody
-error/cancellation. Root replays all five exact exec requests/responses,
-completion markers, both guest/archive manifests, complete metadata/root
-visibility, actual client/producer and the native dump profile. It captures
-73tables,844columns,164index rows,77constraints,120KCU rows and one RC/FK;
-ordered FK endpoints/index/actions agree with DDL. The97401-byte dump has
-73CREATE tables and no warnings. Its tuple data, relational integrity,
-snapshot/restore coherence and gameplay semantics remain unqualified.
+1. **The user's OK** is needed for the steps that change the public repository
+   or the main checkout: R1.3, R1.4, R3.1 and R5.1.
+2. **R4:** one decision on the 89 waiting results.
+3. **R6:** take an app backup, play, and file each bug as an issue.
+4. **R7, in parallel:** the custom server build on isolated state.
 
-All five services exit0 in order, logs prove one new clean DB shutdown, and
-supported down completes. A fresh Root readback confirms the stopped VM/disk/
-socket record,1109 post-run world pins,2084 protected pins and all five original
-personal-service projections. The resource export/cgroup/base checks replay;
-private app TMPDIR remains stable/empty. All120 phase evidence files remain
-unchanged. Only the admitted10rewrites/7stable identity changes/secret ctime
-change occur; no world path is added/deleted and11 preserved inputs match.
-See the [qualified capture](reviews/2026-11-05-T10.010.004-db-discovery-root.md#candidate8-actual-native-dump-profile-and-settled-preservation-qualified).
+## Rules that still hold
 
-**Current terminal baseline:** private B/db-discovery-qualification-root-3
-holds the qualified fresh world/stopped/personal snapshots and reconciliation.
-The post-phase3 world/stopped pins supersede phase2 for later operations;
-retain both. Original41 inputs, eight-record overlay and consumed phases1–3
-stay immutable. Do not rerun a consumed phase or authorize another startup
-with its old admission. New preparation must explicitly bind the latest
-qualified baseline and repeat full selected/current/phase equality under
-exclusive Root custody. Root now personally rechecks the specified file
-baseline: all41 source/120 prior evidence files and2114 unique protected/world
-files match. The first result writer's directory-link-count refusal stays
-unqualified; fresh corrected output exits0 with all checks preserved. See the
-[file-only baseline record](reviews/2026-11-05-T10.010.004-next-baseline-root.md).
-Fresh VM/socket/personal/resource checks still follow; no new runtime phase
-or restore is admitted yet.
+- Keep game assets, installers, saves, credentials and raw evidence local.
+  Publish source and redacted notes only. See
+  [repository scope](../PUBLIC_REPOSITORY.md).
+- Before changing the installed game or any save, take a named backup with the
+  app's own backup feature. Git cannot restore game state.
+- Keep the Mac's internet connected, as the user instructed.
+- Never install the 0.3.2 story source against stock binaries, because it
+  needs the native builtin. Keep the frozen 0.2.0 normal staging separate.
+- Work on a task branch. Leave `origin/main` unchanged until R3.1 is decided.
+  Never force-push.
 
-C8 source/controls and the corrected outer custody wrapper remain separately
-scoped in the dated record:145 authored,13 profile/I/O,4 directory swaps,
-14 independent FK and6 native fake custody probes pass. Root's first extended
-replay refused a logs directory mistaken for a file; it is preserved. Only
-that read-only comparison is repaired in a fresh qualifier; the live capture
-is executed once. Earlier attempts/original supplier scores stay in the
-[paired review](reviews/2026-11-05-T10.010.004-discovery-suppliers.md).
-No verified finding requires a goal change.
+## Earlier detail
 
-The supported-backup codec v2 passes51 isolated synthetic controls, compilation
-and lint, preserving all original32 cases. This repairs observed newline and
-type/literal-profile problems within that subset. Actual full definitions,
-producer/session, root metadata and supported backup/restore semantics remain
-unqualified. Byte-admission, full synthetic oracle and observer controls retain
-their earlier scoped passes in the [local-control record](reviews/2026-11-04-T10.010.004-root.md#observer-local-controls-personally-qualified).
-The same-PID restore launcher and outer custody handling remain unfinished.
-The native kqueue/raw-wait primitive passes seven Root host-fake cases. Claude
-C6 gate passes source reviews, compile/lint, unchanged12 file-helper and21
-parser checks. Astra C2 passes both cross-case regressions. The latest guarded
-native positive reaches two held reads, one GO, unchanged-observer receipt
-join and app raw-reaped0 with complete streams, but **the original harness
-remains unresolved**. Its false descendant predicate kept the idle driver live;
-Root's separate reviewed disposition now observes original session51837 settle
-with exit137. No native baseline PASS or VM/Engine/DB start follows from cleanup.
-
-The exact harness source defect is a generic integer-only JSON decoder applied
-to the valid observer config's limits.term_grace_s0.2. Two independent source/
-fake-record reviews agree. A scoped admission reader and source-shaped
-no-actor fixture are the [next source correction](reviews/2026-11-05-T10.010.004-harness-c3-repair-brief.md).
-Astra C3 is delivered/frozen and passes Root plus independent source review,
-compile/lint and6/6 fresh no-actor checks, including the two original fixture
-checks and both C2 regressions. All86 prior registered names remain,88total.
-Those six controls alone do not qualify a native run; the old decoder required
-the separate cleanup below.
-Root's independent34-file saved-chain replay now exits0 and verifies complete
-historical actor closure. A separate one-use driver-only disposition guard
-passes corrected source review, compile and lint. Root completes its required
-fresh151-row live inventory, unchanged saved-chain replay and exact owner
-checks, one-use driver-only action, guard exit0 and original-supervisor exit137.
-Preserve the failed run; no original evidence or live code is altered. Fresh
-C3 native baseline now passes in1.067seconds with original-supervisor exit0;
-Root checks all75 retained run files, streams/receipt/terminal ordering and
-unchanged sources. Full required coverage remains open. No new testing starts
-after the pause request.
-Original missing full-contract/native cases remain required. Earlier source
-iterations and actual refusals stay in the
-[launch record](reviews/2026-11-05-T10.010.004-db-launch-root.md).
-Both original launch first-delivery scores remain11/20. The older raced Grok
-wrap-up follow-up failed readiness; no restart/terminal-exit assumption follows.
-See the [paired assessment](reviews/2026-11-05-T10.010.004-launch-suppliers.md).
-
-**Timestamp compatibility is selected and Root-qualified.** Both repairs pass
-the same114 original/independent cases and actual73-table/844-column catalog
-admission, preserving both clauses and all metadata. Claude163total cases and
-Grok148total pass, with compile/lint/exact-diff checks. Root chooses Claude
-(20/20 vs18/20) because Grok's control fixtures need two corrections; neither
-score is a general model ranking. Selected unchanged oracle/codec bytes live
-in private B/db-supported-backup-codec-source-root-3, manifest
-2f94ef9f52f40912aaf681a3629b9738dbe792ec970f8e38972f4d420c195407.
-Original packets/suites stay immutable. This qualifies only metadata
-compatibility; no actual rows/backup are parsed. Independent full definitions,
-counts, supported B0 and restore remain open. See the
-[paired result](reviews/2026-11-05-T10.010.004-timestamp-oracle-root.md#paired-verification-complete-claude-compatibility-source-selected).
-
-Supported-backup transitive source inspection is complete. Root authenticates
-16 exact app source bodies and personally reads the stop/restart, era-switch,
-stamp and export paths. A fresh capture must positively prove matching running
-Renewal DB/volume/marker, absent prere selector/volume, already-stopped game
-services and valid local settings; otherwise backup can recreate/switch DBs.
-Current runtime preconditions remain unobserved. Both completed timestamp
-worker terminals are released with transcripts, source branches and frozen
-files preserved. The separate launcher repair needs source corrections; no
-runtime admission or audit closure follows from source delivery/selection.
-Unproven older resources remain untouched.
-
-Offline client-image probes retain a wrong hash literal, the demonstrated
-absent-User serialization difference and an unsupported hard-link refusal.
-Root confirms protected archive preservation, reviews the two exact source
-corrections and runs fresh copies with syntax/lint passes. The third probe
-authenticates archive/config/layers before its conservative hard-link refusal;
-no full artifact/entrypoint pass or runtime default-user claim follows. A fresh
-Root metadata census now passes with all254 links confined by name/target to
-timezone data, no whiteouts and one6088-byte entrypoint candidate exactly equal
-to pinned app source. The focused direct-regular timezone exception passes
-source design review. Grok source implementation/pure controls are accepted
-ready as ctx_52ef5678f627/task_2a3e169ff4a9 on the reopened clean preserved
-lane. Its delivery passes complete source review, fresh compile/lint and30
-Root-run pure controls; source bytes stay unchanged. Root's actual archive
-replay now qualifies the entrypoint/client/init artifact projection: exact
-entrypoint source, identified client, empty init scripts and254 admissible
-links. Runtime user/defaults, SQL transport and initialization remain open;
-no client/VM/container starts. The settled Grok image-profile terminal is confirmed released. The pure18-record sentinel-verifier comparison is complete. Both suppliers
-pass the identical68 Root cases; Claude also passes73 authored checks and
-Grok25 grouped checks, with compile/lint and unchanged inputs. Both score20/20
-for this component; Root selects unchanged Claude source as the smaller
-maintenance option. This is a scoped tie-break, not a provider ranking or
-actual transport qualification. Both settled supplier terminals are released
-with sources/transcripts preserved. Actual SQL transport, disposable controller
-and new runtime admission remain open. See the
-[client-format record](reviews/2026-11-05-T10.010.004-client-format-root.md).
-
-Root owns all runtime work. Refresh the exact owned VM/world/resources and
-personal projections before startup. Supported ordinary up can initialize/write
-state; discovery is read-only only after exact-ID TERM/exited0 of four game
-services, retaining the same DB. Unknown exec/up/actor completion blocks all
-automatic shutdown. Keep the Mac online and personal world untouched.
-
-Managed-client protocol/static identity and graceful owned stop are qualified;
-rendering/game/items/saves remain unverified. Earlier attempts stay in the
-[dated client record](reviews/2026-11-04-T10.010.004-root.md#managed-client-protocol-static-and-owned-stop-personally-qualified).
-
-Then qualify the supported disposable DB backup/restore and complete semantic
-S0–S4 readback using the [corrected paired-plan contract](reviews/2026-11-05-T10.010.004-db-plan-root.md).
-Use the same owned VM/world/client, refreshed1109-file baseline, existing
-Chinese assets and bounded resources. After the DB gate,
-verify isolated browser rendering, fixture parsing/200 rows, effective items,
-ordinary A/B, capacity-probe purity and saves. Keep personal state untouched
-and the Mac online. Root classifies the five startup diagnostics from pinned
-source/logs: four nonfatal missing override imports and one localized recruiter
-OnInit name mismatch. Actual image defaults/functional follow-up remain open;
-no all-NPC acceptance follows. No verified finding requires a goal change. See
-[diagnostic classification](reviews/2026-11-04-T10.010.004-root.md#startup-diagnostics-source-classification-personally-checked).
-
-Completed startup/build/asset prerequisites and comparisons stay in the
-[dated Root record](reviews/2026-11-04-T10.010.004-root.md). Actual unpatched
-process/cwd/UID/GID/binary and17 generated-mount reads are qualified; the
-patched image still needs its corresponding actual A/B run. Existing DB/network
-remain retained. Settled suppliers are released with branches preserved.
-
-## Four audit tasks remain open
-
-- **T10.010.004 — full binaries and ordinary items.** Both full artifacts and
-  their exact dependency closure, immutable images and original-library loaders
-  pass Root's fresh offline replay. Process/generated-mount and managed-client
-  protocol/static/owned-stop checks are qualified. Qualify isolated backup/
-  restore and integrated client/game, then verify ordinary stack/new-slot,
-  weight/full-bag, equipment/rental/GUID and save/re-entry behavior. The capacity
-  probe must remain read-only. Use the [ordinary-item runbook](runbooks/T10.010.004-ordinary-item-verification.md)
-  and [image source readiness](reviews/2026-11-04-T10.010.004-image-source.md).
-- **T10.010.005 — coherent release and withdrawal.** Gate/manifests/runbooks
-  are source-integrated as `efa9af82`; actual runtime pins remain unqualified.
-  Bind .004/.006/isolated .007 evidence, then rehearse installation, full Apply,
-  save/restart, journal/play and withdrawal. Preserve all four quest definitions
-  and three exits. See [selected source and remaining gate](reviews/2026-11-04-T10.010.005-root.md#selected-source-and-integrated-verification).
-- **T10.010.006 — real rewards and persistence.** Analysis/runbook are
-  source-integrated as `a75eeb2e`; actual EXP, level-up, callback, reward,
-  save/re-entry/restart and repeat behavior remain unqualified. C4 stays
-  skipped/not captured without a qualified observation method; durable
-  quarantine and crash atomicity are unproved. See [selected analysis](reviews/2026-11-04-T10.010.006-root.md#corrected-source-analysis-selected-and-integrated).
-- **T10.010.007 — native story to normal play.** After .004–.006, verify the
-  real parser/OnInit, four actors, quest states, capacity/refusal/retry, rewards,
-  persistence and withdrawal in isolation, then supported normal installation,
-  full Apply and ordinary journal/travel/progression with progress preserved.
-  See [the frozen seven-task contracts](NEXT_ACTIONS.md#seven-bounded-tasks).
-
-Keep frozen normal **0.2.0 staging** separate from **0.3.2 source**. Do not
-install 0.3.2 against stock binaries or substitute stock `checkweight` for its
-native capability. The [old normal-apply runbook](runbooks/T10.008-T10.009-normal-apply.md)
-is 0.2.0-only; its three-row withdrawal is unsafe for 0.3.2 D-state progress.
-Source tests and earlier isolated scenes do not close these runtime gates.
-
-## Other unfinished milestone work
-
-1. **Full-world coverage:** reconcile effective maps/spawns/monsters,
-   items/skills, NPCs, quest chains, instances and dynamic resources; resolve
-   the 82 gaps and declare a coherent version/content boundary and estimate.
-   Basic local play is available in tested scenarios, not full-game proof.
-2. **Chinese/input:** after functionality, finish remaining UI, NPC/story,
-   system text and real macOS IME checks using existing resources first.
-3. **Final qualification:** complete required coverage, offline/performance
-   and recovery checks, rehearse the user guide and obtain explicit acceptance.
-   T11 party-only adaptations do not block milestone 1.
-
-Use [Tasks](TASKS.md) for IDs/dependencies, [Project map](PROJECT_MAP.md) for
-the remaining flow and [Next actions](NEXT_ACTIONS.md) for audit acceptance.
-
-## Ownership, preservation and Git
-
-- Four game worlds were identified; the save-free build VM is separate.
-  Their bindings are not interchangeable. Refresh the exact intended world,
-  Engine/socket/service/save bindings and resource evidence before runtime.
-  Root retains serial runtime ownership; source work can proceed independently.
-- Before changing existing personal state, make a named current backup and
-  prove restoration on isolated state under [Workflow](WORKFLOW.md#rollback).
-  Fresh build-only initialization uses the isolated-new-state allowance;
-  it does not qualify personal backup/restore or authorize personal RAM/restart.
-- [Oct25 saves, backup inspection and RAM projections](reviews/2026-10-25-T10.010.md#idle-saves-and-fresh-whole-world-backup-pass)
-  are historical evidence, not current ownership or restored-backup proof.
-  Old IDs, start times, memory snapshots and admissions are not authority.
-- Keep the Mac's internet connected. Keep assets, installers, raw evidence,
-  backups, credentials and saves private; publish source and redacted evidence.
-- Commit/push only the coordination feature branch,
-  `ShemYu/reverse-the-Ragnarok-Online-to-play-by-myself`; `origin/main` remains
-  unchanged at `c6314bbd`. No new local-main merge or history/rule changes are
-  authorized. Record verified checkpoints before advancing; Git cannot restore
-  external game state.
-
-[History](HISTORY.md) and the [dated execution record](reviews/2026-11-04-execution.md)
-retain completed results, comparisons and failed attempts. This STATUS is the
-authority for execution state and next action; dated evidence retains its
-original scope. Archiving `ready_for_user` work does not accept it.
+The full 2026-11-05 status is preserved in
+[HISTORY-2026-11-05-STATUS.md](HISTORY-2026-11-05-STATUS.md), and the
+[resume checkpoint](reviews/2026-11-05-resume-checkpoint.md) has the exact
+private evidence paths. That status covers the database qualification chain,
+the private evidence paths and the runtime bindings. Use them when R7 needs
+those details. Do not treat old process IDs or admissions as current.

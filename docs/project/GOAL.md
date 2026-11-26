@@ -1,17 +1,27 @@
 # Renewal solo milestone: goal and feasibility
 
-Feasibility review: 2026-10-22. Inspection/design: 2026-10-29. Execution resumed: 2026-11-04.
-Owner: coordinating Codex. **The active thread goal resumes the seven audit tasks.** Current
-work starts with safe verification, provisional coverage and exact build inputs;
-the full goal and functionality-first order are unchanged. [Current status](STATUS.md)
-gives the current action; [History](HISTORY.md) holds completed records.
-The [2026-10-29 plan](NEXT_ACTIONS.md) adds reproducible verification/build
-prerequisites and a parallel provisional content ledger. It makes no new
-full-milestone estimate, runtime acceptance or scope reduction.
+Feasibility review: 2026-10-22. Inspection/design: 2026-10-29. Refocused: 2026-11-26.
+**The goal is now split into two milestones** (user decision, 2026-11-26).
+The [refocus plan](REFOCUS-2026-11-26.md) sets the order of work, and
+[Status](STATUS.md) gives the current action. [History](HISTORY.md) holds
+completed records. The earlier [2026-10-29 plan](NEXT_ACTIONS.md) is kept for
+its milestone 2 contracts.
 
 ## User decisions
 
-The first milestone targets the **full Modern / Renewal Ragnarok Online game** for personal play on this Mac: maps, monsters, story/quests, Traditional Chinese game UI/text and persistent progress. On2026-10-19 the user clarified that “all content” means the full game, rather than a single-map game, and deferred party-only content to the next phase. The user also requires durable documentation for stateless agents, supervised phases, task-level Claude/Grok comparisons, coordinator verification before user evaluation, and Git rollback controls.
+**2026-11-26 — two milestones, legacy pruned.** After a project inspection the
+user chose: (A) **milestone 1 plays what exists** — Ragnarok Offline v1.6.3 in
+Renewal mode, with the content its rAthena server already implements and the
+installed Chinese overlays; only what breaks in play is fixed; (B) **milestone 2
+fills the gaps** — the full-game goal below is unchanged, and missing story
+chains, the 82 resource gaps and full Traditional Chinese move there instead
+of blocking play; (C) the legacy Godot/Character Lab/character-workflow line is
+pruned to archive tags. The same decision lightens the process: one agent per
+task, with a second model only for risky changes. See the
+[refocus plan](REFOCUS-2026-11-26.md). The paragraphs below are the earlier
+decisions; they still define milestone 2.
+
+Milestone 2 (the original first milestone) targets the **full Modern / Renewal Ragnarok Online game** for personal play on this Mac: maps, monsters, story/quests, Traditional Chinese game UI/text and persistent progress. On2026-10-19 the user clarified that “all content” means the full game, rather than a single-map game, and deferred party-only content to the next phase. The user also requires durable documentation for stateless agents, supervised phases, task-level Claude/Grok comparisons (limited to risky changes since 2026-11-26), coordinator verification before user evaluation, and Git rollback controls.
 
 After documentation checkpoint `35ad527`, the user instructed “follow the strategy I told you, finished all these steps” and activated the thread goal. Following the later pause and expert re-audit, the active 2026-11-04 goal explicitly asks to finish the seven audit tasks with Orca workers. See the [execution record](reviews/2026-11-04-execution.md). Resumption does not establish that the game or later acceptance gates are complete.
 
@@ -70,7 +80,7 @@ Current cost decisions, clarified after the user's cost question on2026-10-19:
 
 - No current step is stopped by a verified financial limit. Continue the existing RO stack; a full engine reconstruction remains deferred because it adds implementation and verification work without establishing broader playable coverage first.
 - Follow the user's functionality-first order and reuse available Taiwan text/resources before bulk translation. Remaining translation is deferred work, not removed from the final goal.
-- Keep independent Claude/Grok comparison on every bounded task. Size tasks around meaningful reviewable deliverables, grouping related small checks within them; do not create a new paired task for each assertion or routine command. Freeze common inputs once and repeat checks when changed source, failures or unresolved concerns justify them.
+- Superseded on 2026-11-26: use independent Claude/Grok comparison only for risky changes (see AGENTS). Originally: keep independent Claude/Grok comparison on every bounded task. Size tasks around meaningful reviewable deliverables, grouping related small checks within them; do not create a new paired task for each assertion or routine command. Freeze common inputs once and repeat checks when changed source, failures or unresolved concerns justify them.
 - The inspected Mac has headroom in the measured baseline; there is no identified hardware/cloud purchase needed for the current checks. This is not a heavy-scene guarantee. Exact provider billing is not observed, so no invented money total or projected saving is reported. Track observable task duration, rework and local resource use; T07 must still produce a gap-based full estimate.
 
 The82remaining RSW resource gaps are open compatibility/content work. Buying

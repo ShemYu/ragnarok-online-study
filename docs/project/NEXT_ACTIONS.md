@@ -1,5 +1,10 @@
 # Expert re-audit — next actions
 
+**Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
+work.** The contracts below still define milestone 2. Tasks .004–.007
+continue as refocus R7 with one agent, plus a second model for steps that
+touch saves or installed state.
+
 Designed 2026-10-29; execution activated 2026-11-04 by the current thread goal.
 T00.006 safe verification, T06.005.001 provisional metadata/tooling and
 T10.010.003 preparation/recipe are self-verified and integrated; see

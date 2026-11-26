@@ -1,22 +1,62 @@
 # Roadmap
 
-## Active milestone — Modern / Renewal solo RO
+The user decided on 2026-11-26 to split the goal into two milestones and prune
+the legacy prototypes. The [refocus plan](docs/project/REFOCUS-2026-11-26.md)
+holds the checklist, with an expected result for each step. [Current
+status](docs/project/STATUS.md) gives the next action.
 
-The user prioritizes playing the full Modern/Renewal game locally on a Mac, with maps, monsters, story, Traditional Chinese and persistent personal progress. Party-only activities and their solo adaptations are deferred to the next phase. The local emulator/browser baseline is playable in tested scenarios; exact complete coverage and full Chinese story remain unverified. **Game execution is paused at the2026-10-25 handoff.** Conservative source cleanup, legacy archival and current feature-branch commit/push are authorized. The 2026-10-28 request also authorizes the fast-forward merge into local `main`; `origin/main` stays unchanged.
+## Milestone 1: play what exists
 
-1. **P0:** document goal, feasibility, task ownership, paired model comparison, root verification and Git/state recovery.
-2. **P1:** establish a version-pinned local runtime, compatible assets, basic gameplay/persistence/recovery, measured resources and a Chinese pilot.
-3. **P2:** prioritize functional content inventory, identify actual version/coverage and gameplay gaps, and produce a gap-based estimate without narrowing the full-game goal.
-4. **P3:** verify/repair ordinary gameplay first, then remaining localization/input gaps using existing resources where possible; keep party-only entries and dependencies explicit.
-5. **P4:** qualify required coverage, rehearse setup/restore, and hand over a root-verified build for user acceptance.
-6. **Later phase (T11):** address deferred party-only activities and define any solo adaptations. This does not block first-milestone delivery.
+Play Ragnarok Offline v1.6.3 locally in Renewal mode, with the content its
+rAthena server already implements and the installed Chinese overlays.
 
-Read [current status](docs/project/STATUS.md), [remaining-work map](docs/project/PROJECT_MAP.md), [unfinished tasks](docs/project/TASKS.md), [phase gates](docs/project/PHASES.md) and [Git/model workflow](docs/project/WORKFLOW.md). [History](docs/project/HISTORY.md) preserves completed work. After resumption, the immediate step is the native0.3.2build, followed by isolated story/reward/save checks and supported normal integration. A worker result requires Root verification before user evaluation.
+- Take an app backup before each session.
+- Play, and file each bug as a GitHub issue with the expected behaviour.
+- Fix progress blockers first.
 
-## Retired research
+**Done when:** the user plays, relaunches, finds the same character, items and
+quests, and explicitly accepts the milestone.
 
-The earlier Godot prototype and Character Lab are retired from the active
-repository at the user's request. The complete source/report snapshot remains
-under [the archive tag](https://github.com/ShemYu/ragnarok-online-study/tree/archive/legacy-prototypes-2026-10-25).
-See [verified archive and recovery](docs/project/reviews/2026-10-25-T00.003.md).
-These historical projects are no longer part of the execution queue.
+## Milestone 2: fill the gaps
+
+This keeps the full-game goal in [Goal](docs/project/GOAL.md): maps, monsters,
+story and quests, Traditional Chinese throughout, and persistent progress.
+
+1. Build the custom rAthena map server for the Chapter 1 story slice (0.3.2),
+   check ordinary items on isolated state, then install the slice with a
+   backup.
+2. Reconcile world content and the 82 open resource gaps, then estimate the
+   remaining story work from that list.
+3. Finish the remaining Chinese text and real macOS input.
+4. Qualify coverage, recovery and performance, and hand over with a play
+   guide.
+
+The earlier contracts in [Next actions](docs/project/NEXT_ACTIONS.md),
+[Tasks](docs/project/TASKS.md) and [Phases](docs/project/PHASES.md) still
+define this work in detail. Since 2026-11-26 they use the lighter process in
+[AGENTS](AGENTS.md).
+
+## Later phase
+
+- Party-only activities and any solo adaptations (T11). These don't block
+  either milestone.
+
+## Retired and pruned work
+
+These lines are outside the active project. Each one is kept whole in a Git
+tag; restore one only when the user brings it back.
+
+| Work | Tag | Contents |
+| --- | --- | --- |
+| Godot prototype and browser Character Lab, retired 2026-10-25 | [`archive/legacy-prototypes-2026-10-25`](https://github.com/ShemYu/ragnarok-online-study/tree/archive/legacy-prototypes-2026-10-25) | Full source and reports; see [the archive record](docs/project/reviews/2026-10-25-T00.003.md) |
+| Style-consistent character workflow, pruned 2026-11-26 | `archive/character-workflow-2026-10-04` | `fix/style-consistent-import` plus the 2026-10-04 artwork-pipeline snapshot (`2aa11e65`, also on branch `handoff/cloud-2026-10-03`) |
+
+To inspect one without changing your checkout:
+
+```sh
+git show archive/character-workflow-2026-10-04:docs/character-lab/WORKFLOW.md
+git worktree add ../legacy-character-workflow archive/character-workflow-2026-10-04
+```
+
+This is an offline game-development study. A public server, online service and
+exact battle-formula parity are outside both milestones.

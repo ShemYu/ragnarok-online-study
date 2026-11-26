@@ -1,5 +1,8 @@
 # Remaining work and supervision
 
+**Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
+work.** This map shows the milestone 2 dependency flow as of 2026-11-05.
+
 Updated: 2026-11-05 JST. **Seven-task execution active.**
 All three prerequisite source/tooling tasks are integrated. Both full binary
 artifacts, immutable images and original-library loaders pass Root's replay;

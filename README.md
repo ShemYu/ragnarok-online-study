@@ -1,30 +1,30 @@
-# Ragnarok Online Study — Renewal solo milestone
+# Ragnarok Online Study — Renewal solo play
 
-The current goal is the **full Modern / Renewal RO game** for personal play on this Mac, including maps, monsters, story, Traditional Chinese game UI/text and persistent progress. Party-only activities and their solo adaptations are a later phase. The proposed foundation is an existing RO emulator/client stack; its exact version, complete content coverage and full Chinese support still need verification. The content inventory must expose gaps without reducing the goal to a small sample.
+The goal is the **Modern / Renewal RO game** for personal play on this Mac. The
+user decided on 2026-11-26 to reach it in two milestones:
 
-**Current priority: gameplay functionality first.** Verify maps, monsters, combat, jobs, items, quests and persistence before remaining translation/input work. Existing Chinese support stays enabled; full Traditional Chinese remains in the final goal.
+1. **Play what exists.** Ragnarok Offline v1.6.3 in Renewal mode, with the
+   content its rAthena server already implements and the installed Chinese
+   overlays. Fix what breaks during play.
+2. **Fill the gaps.** Add the missing story chains, resolve the 82 open
+   resource gaps and finish Traditional Chinese throughout, toward the full
+   game in [Goal](docs/project/GOAL.md).
 
-**Start at [current status](docs/project/STATUS.md).** Stateless agents should read [AGENTS.md](AGENTS.md), then the assigned task and evidence. Runtime and content claims require the task-specific evidence recorded there; the current pause state controls execution.
+Party-only activities are a later phase. The legacy Godot and Character Lab
+lines are pruned to archive tags.
 
-**Current handoff (2026-10-25): game execution is paused.** Basic local browser
-play and saved progress are verified; full world/story/Chinese coverage remains
-unfinished. The active documents show remaining work, with completed records
-preserved in [History](docs/project/HISTORY.md). The current authorized work is
-conservative source cleanup, archiving the retired prototypes and feature-branch
-publication. On 2026-10-28 the user also authorizes a merge into local `main`;
-the reviewed source is fast-forwarded locally. `origin/main` stays unchanged.
-
-The 2026-10-29 [expert re-audit](docs/project/reviews/2026-10-29-T00.005.md)
-defines [seven bounded next tasks](docs/project/NEXT_ACTIONS.md). Inspection
-and design proceed; game implementation and installation remain paused.
+**Start at [current status](docs/project/STATUS.md)** and the
+[refocus plan](docs/project/REFOCUS-2026-11-26.md), which lists each step with
+its expected result. Agents should read [AGENTS.md](AGENTS.md) first.
 
 | Planning document | Purpose |
 | --- | --- |
+| [Refocus plan](docs/project/REFOCUS-2026-11-26.md) | Current order of work, expected results and progress log |
 | [Goal and feasibility](docs/project/GOAL.md) | Decisions, known facts, uncertainties, candidate sources and initial estimates |
 | [Supervisory phases](docs/project/PHASES.md) | Coordinator verification and end-user acceptance at each gate |
 | [Unfinished task board](docs/project/TASKS.md) | Remaining tasks, dependencies, next actions and acceptance contracts |
 | [Completed work and history](docs/project/HISTORY.md) | Original task dispositions, verification evidence and dated snapshots |
-| [Workflow and Git control](docs/project/WORKFLOW.md) | Paired Claude/Grok comparison, stateless handoff, branches and rollback |
+| [Workflow and Git control](docs/project/WORKFLOW.md) | Stateless handoff, second opinions for risky changes, branches and rollback |
 | [Roadmap](ROADMAP.md) | Active direction and deferred historical work |
 
 ## Repository scope
@@ -64,14 +64,17 @@ runtime or full-content acceptance. See the [test classification](docs/project/T
 for every tracked test entry point. Mutation suites run only through
 `tools/renewal/run_isolated_suite.mjs`, which needs an explicit private `--corpus`.
 
-## Retired prototypes
+## Retired and pruned prototypes
 
-The user retired the Godot prototype and browser Character Lab on 2026-10-25.
-Their code, launchers, tests and reports are removed from this active branch and
-preserved under Git tag
-[`archive/legacy-prototypes-2026-10-25`](https://github.com/ShemYu/ragnarok-online-study/tree/archive/legacy-prototypes-2026-10-25).
-[Archive verification and recovery](docs/project/reviews/2026-10-25-T00.003.md)
-records the exact boundary. Existing ignored assets are not deleted.
+The user retired the Godot prototype and browser Character Lab on 2026-10-25,
+and pruned the style-consistent character workflow on 2026-11-26. Their code,
+launchers, tests and reports are not in the active branch. They are preserved
+under Git tags
+[`archive/legacy-prototypes-2026-10-25`](https://github.com/ShemYu/ragnarok-online-study/tree/archive/legacy-prototypes-2026-10-25)
+and `archive/character-workflow-2026-10-04`. The
+[archive record](docs/project/reviews/2026-10-25-T00.003.md) gives the exact
+boundary of the first tag, and the [roadmap](ROADMAP.md#retired-and-pruned-work)
+describes both. Existing ignored assets are not deleted.
 
 To inspect the old source without changing this checkout:
 
@@ -80,4 +83,4 @@ git fetch origin tag archive/legacy-prototypes-2026-10-25
 git show archive/legacy-prototypes-2026-10-25:README.md
 ```
 
-The tag versions source only; it does not contain private assets or saves.
+The tags contain source only, with no private assets or saves.
