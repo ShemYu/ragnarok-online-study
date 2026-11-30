@@ -2,7 +2,7 @@
 
 ## Stateless startup
 
-Read root [AGENTS.md](../../AGENTS.md), [Status](STATUS.md), [Goal](GOAL.md), the assigned [task](TASKS.md) and its [phase](PHASES.md). Verify branch, base commit and working-tree ownership. Read the task's linked evidence, not every historical transcript. If the task lacks acceptance criteria or inputs, ask the coordinator before mutating anything.
+Read root [AGENTS.md](../../AGENTS.md), [Status](STATUS.md), [Goal](GOAL.md), the [refocus plan](REFOCUS-2026-11-26.md) and the assigned [GitHub issue](https://github.com/ShemYu/ragnarok-online-study/issues) (or historical milestone 2 contract in [archived Tasks](HISTORY-2026-11-30-TASKS.md) and [archived Phases](HISTORY-2026-11-30-PHASES.md)). Verify branch, base commit and working-tree ownership. Read the task's linked evidence, not every historical transcript. If the task lacks acceptance criteria or inputs, ask the coordinator before mutating anything.
 
 **Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
 work** and the older pause and goal states below are historical. One agent
@@ -20,7 +20,8 @@ does not itself resume game implementation.
 The 2026-10-29 expert re-audit authorizes inspection/design and controlled
 source checks while keeping game execution paused at that date. The active
 2026-11-04 thread goal now resumes the seven audit tasks with Orca workers;
-see the [execution record](reviews/2026-11-04-execution.md). Its [next actions](NEXT_ACTIONS.md)
+see the [execution record](reviews/2026-11-04-execution.md). Its
+[archived next actions](HISTORY-2026-11-30-NEXT_ACTIONS.md)
 require self-isolated mutation suites and explicit public/private test inputs.
 Do not use broad discovery or a private historical wrapper as a public test
 entrypoint. Reproduce proposed simplifications against existing counterexamples
@@ -28,10 +29,13 @@ before changing the implementation or asking the user to choose a new strategy.
 
 ## Active documentation and completed history
 
-- STATUS contains the current pause/execution state, remaining gates, concise
-  preserved baseline, evidence and next owner/action.
-- PROJECT_MAP shows the remaining dependency flow. TASKS lists unfinished
-  deliverables and their dependencies/next actions, without launch chronology.
+- STATUS contains the current milestone state, remaining gates, concise
+  preserved baseline, evidence and next owner/action, linking directly to
+  [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues).
+- The four pre-refocus planning boards (`TASKS.md`, `PROJECT_MAP.md`,
+  `NEXT_ACTIONS.md`, `PHASES.md`) were retired on 2026-11-30 into dated history
+  snapshots (`HISTORY-2026-11-30-*.md`; see [History](HISTORY.md#preserved-snapshots)).
+  Active tasks are tracked in GitHub Issues and [REFOCUS-2026-11-26.md](REFOCUS-2026-11-26.md).
 - On completion of a scoped task, record Root's actual result in its dated
   review and checkpoint it. Move the finished active-board row into dated
   history, preserving its ID, original disposition, evidence and comparison.

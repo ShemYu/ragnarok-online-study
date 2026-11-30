@@ -1,3 +1,15 @@
+# Archived NEXT_ACTIONS.md: 2026-11-30
+
+Historical snapshot retired under refocus R5.2 from commit
+`8c4e76122dedcdf090cfbc43565b3ebc1cf7885c`. Use [Status](STATUS.md), the
+[refocus plan](REFOCUS-2026-11-26.md) and
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
+current work.
+
+Original bytes: 7565; SHA-256: `a801aa26344a0b09f38d87f1cadefac243d02ec55144d89a8a3e26623fbcbf9f`.
+
+---
+
 # Expert re-audit — next actions
 
 **Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of

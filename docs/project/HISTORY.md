@@ -12,7 +12,7 @@ The old board contains 157 rows. The active board retains 37 unfinished rows
 | Original disposition | Records | Meaning retained |
 | --- | ---: | --- |
 | `accepted` | 1 | T00 documentation baseline explicitly accepted |
-| `ready_for_user` | 89 | Scoped verification complete; explicit user acceptance still pending |
+| `ready_for_user` | 89 | Scoped verification complete at 2026-10-25; closed as superseded on 2026-11-30 under refocus R4.1 |
 | `self_verified` | 30 | Root verified the stated source/research/tool scope; later integration may remain open |
 
 The parent ledger remains 4/14 qualified checkpoints: T00 accepted and
@@ -50,7 +50,7 @@ preserve the branch boundary and paused game scope.
 
 T00.005 is `self_verified` for expert inspection/design and its scoped fresh
 checks. The [audit findings and actual provider comparison](reviews/2026-10-29-T00.005.md)
-lead to [seven planned next tasks](NEXT_ACTIONS.md), a new total of 44 open
+lead to [seven planned next tasks](HISTORY-2026-11-30-NEXT_ACTIONS.md), a new total of 44 open
 rows, safe documentation commands and an explicit 0.2.0-only runbook banner.
 All original 37 unfinished IDs/statuses/dependencies survive. No game gate is
 closed and no installed files, saves or gameplay change in this inspection.
@@ -81,20 +81,54 @@ The active board has 41 unfinished rows; three of seven audit tasks are
 self-verified. All six initial supplier terminals are released. The real
 Linux build, item regressions and release/game acceptance remain open.
 
+## 2026-11-30 refocus decisions: R4.1 queue closure and R5.2 board archival
+
+- **R4.1 decision (2026-11-30 JST, owner-approved Option 2):** All 89
+  historical `ready_for_user` records in
+  [HISTORY-2026-10-25-TASKS.md](HISTORY-2026-10-25-TASKS.md) (reconciled by
+  area in [R4.1-READY-FOR-USER-DIGEST.md](R4.1-READY-FOR-USER-DIGEST.md):
+  T01: 1, T02: 1, T03: 1, T04: 2, T05: 12, T06: 20, T07: 50, T10: 2; 0 named
+  exceptions) are **closed as superseded by the
+  [2026-11-26 refocus plan](REFOCUS-2026-11-26.md)**. Zero unreviewed
+  `ready_for_user` rows remain. This is administrative closure of the
+  pre-refocus review queue; all existing evidence, dated reviews and immutable
+  history snapshots remain untouched, and no full-game coverage or open runtime
+  gate is claimed passed.
+- **R5.2 board archival (2026-11-30 JST):** The four pre-refocus planning
+  boards (`TASKS.md`, `PROJECT_MAP.md`, `NEXT_ACTIONS.md`, `PHASES.md`) are
+  archived into dated `HISTORY-2026-11-30-*.md` snapshots below. Active
+  planning documents are now `AGENTS.md`, `README.md`, `ROADMAP.md`,
+  `GOAL.md`, `STATUS.md`, `WORKFLOW.md` and `REFOCUS-2026-11-26.md`, with task
+  tracking moved to
+  [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues)
+  (milestone 2 issue drafts staged in [R5.1-ISSUE-DRAFTS.md](R5.1-ISSUE-DRAFTS.md)).
+
 ## Preserved snapshots
 
-- [Original task ledger and acceptance contracts](HISTORY-2026-10-25-TASKS.md):
-  all task rows and original evidence links, including finished source tasks.
-- [Detailed verification/progress history](HISTORY-2026-10-25-STATUS.md):
+- [Original task ledger and acceptance contracts (2026-10-25)](HISTORY-2026-10-25-TASKS.md):
+  all 157 original task rows and evidence links, including finished source tasks.
+- [Detailed verification/progress history (2026-10-25)](HISTORY-2026-10-25-STATUS.md):
   previous runtime checks, failures, repairs, backups and dated decisions.
-- [Earlier ASCII supervision maps and model results](HISTORY-2026-10-25-PROJECT_MAP.md).
+- [Earlier ASCII supervision maps and model results (2026-10-25)](HISTORY-2026-10-25-PROJECT_MAP.md).
+- [Status snapshot before noarch repair (2026-11-04)](HISTORY-2026-11-04-STATUS.md).
+- [Status snapshot before the 2026-11-26 refocus (2026-11-05)](HISTORY-2026-11-05-STATUS.md):
+  verbatim pause checkpoint from `da6dae2`.
+- [Retired unfinished task board (2026-11-30)](HISTORY-2026-11-30-TASKS.md):
+  41 open pre-refocus rows and parent acceptance contracts archived under R5.2.
+- [Retired ASCII project map (2026-11-30)](HISTORY-2026-11-30-PROJECT_MAP.md):
+  milestone 2 dependency flow archived under R5.2.
+- [Retired expert re-audit next actions (2026-11-30)](HISTORY-2026-11-30-NEXT_ACTIONS.md):
+  seven-task audit contracts archived under R5.2.
+- [Retired supervisory phases (2026-11-30)](HISTORY-2026-11-30-PHASES.md):
+  P0–P4 gate table archived under R5.2.
 
-Each snapshot records its source commit and the original full-file hash/size.
-Relative links remain valid because the files stay in the same directory.
-Historical instructions and worker states are snapshots, not current actions.
-Dated reviews, frozen briefs/profiles and all source commits are preserved.
+Each snapshot records its source commit and (where archived for board cleanup)
+original full-file hash/size. Relative links remain valid because the files
+stay in the same directory. Historical instructions and worker states are
+snapshots, not current actions. Dated reviews, frozen briefs/profiles and all
+source commits are preserved.
 
-Use [Status](STATUS.md), [unfinished tasks](TASKS.md) and the [remaining-work map](PROJECT_MAP.md)
-for the current paused handoff. A documentation/commit/push request does not
-resume game implementation. Preserve current saves and the existing local
-backup; source publication does not include them.
+Use [Status](STATUS.md), the [refocus plan](REFOCUS-2026-11-26.md) and
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
+current work. Preserve current saves and local app backups; public source
+publication does not include them.

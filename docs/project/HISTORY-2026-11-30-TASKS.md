@@ -1,3 +1,16 @@
+# Archived TASKS.md: 2026-11-30
+
+Historical snapshot retired under refocus R5.2 from commit
+`8c4e76122dedcdf090cfbc43565b3ebc1cf7885c`. Use [Status](STATUS.md), the
+[refocus plan](REFOCUS-2026-11-26.md) and
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
+current work. Internal links to the co-archived `NEXT_ACTIONS.md` board are
+updated to `HISTORY-2026-11-30-NEXT_ACTIONS.md` so relative links remain valid.
+
+Original bytes: 24901; SHA-256: `e22419cb65a4f17682a852da98e71066b5e697e44a552db8ddecda1ccc159603`.
+
+---
+
 # Unfinished task board
 
 **Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
@@ -19,13 +32,13 @@ limits. Source-only completion does not close a parent's native/game gate.
 Dependencies may refer to completed IDs in the historical ledger.
 The original unfinished IDs' brief, profile and evidence links are preserved
 in the [dated original task ledger](HISTORY-2026-10-25-TASKS.md). The seven
-newly designed tasks use [Next actions](NEXT_ACTIONS.md) for their bounded
+newly designed tasks use [Next actions](HISTORY-2026-11-30-NEXT_ACTIONS.md) for their bounded
 acceptance; freeze their task-specific execution inputs before dispatch.
 
 The expert re-audit adds seven planned children to the 37 previously unfinished
 rows. T00.006, T06.005.001 and T10.010.003 are self-verified in [History](HISTORY.md), leaving 41 open
 rows. Their bounded outputs, acceptance and parallel lanes are defined in
-[Next actions](NEXT_ACTIONS.md). Their execution starts with three independent
+[Next actions](HISTORY-2026-11-30-NEXT_ACTIONS.md). Their execution starts with three independent
 source lanes; installed-state mutations require the later runtime gates.
 
 ## Resume order

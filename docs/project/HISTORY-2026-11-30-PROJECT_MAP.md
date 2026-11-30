@@ -1,3 +1,17 @@
+# Archived PROJECT_MAP.md: 2026-11-30
+
+Historical snapshot retired under refocus R5.2 from commit
+`8c4e76122dedcdf090cfbc43565b3ebc1cf7885c`. Use [Status](STATUS.md), the
+[refocus plan](REFOCUS-2026-11-26.md) and
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
+current work. Internal links to the co-archived `TASKS.md` and
+`NEXT_ACTIONS.md` boards are updated to their `HISTORY-2026-11-30-*.md` paths
+so relative links remain valid.
+
+Original bytes: 10073; SHA-256: `633e6bba0d25b65ebfed398845bcb6f4f117497534f72cab8077f3aa38de31a2`.
+
+---
+
 # Remaining work and supervision
 
 **Since 2026-11-26 the [refocus plan](REFOCUS-2026-11-26.md) sets the order of
@@ -11,7 +25,7 @@ Actual DB discovery and settled preservation pass Root's replay. Independent
 full definitions/counts, supported backup, oracle compatibility and launch
 custody remain open before integrated rendering and ordinary items.
 Release-gate and reward/save source are integrated. See
-[the detailed next actions](NEXT_ACTIONS.md) and [audit](reviews/2026-10-29-T00.005.md).
+[the detailed next actions](HISTORY-2026-11-30-NEXT_ACTIONS.md) and [audit](reviews/2026-10-29-T00.005.md).
 
 ```text
 FULL MODERN / RENEWAL PERSONAL GAME
@@ -152,6 +166,6 @@ See [safe runner](reviews/2026-11-04-T00.006-root.md) and
 gaps remain open. The historical private constructor suite remains 48/56.
 
 [Current status](STATUS.md) is authoritative for pause state, the preserved
-baseline and the next action. [Unfinished tasks](TASKS.md) gives task-level
+baseline and the next action. [Unfinished tasks](HISTORY-2026-11-30-TASKS.md) gives task-level
 ownership and dependencies. [History](HISTORY.md) preserves completed work,
 model comparisons and the earlier detailed maps without crowding this queue.

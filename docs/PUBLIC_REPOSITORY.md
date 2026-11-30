@@ -3,7 +3,8 @@
 This repository contains the source, authored tests and project records for
 [the Modern/Renewal solo milestone](project/GOAL.md). The local game is playable
 in tested scenarios; full content coverage remains unverified. Follow
-[current status](project/STATUS.md) for the pause boundary and remaining work.
+[current status](project/STATUS.md) for the current milestone status and
+remaining work.
 Cloning the source does not install or launch the game.
 
 ## Versioned content

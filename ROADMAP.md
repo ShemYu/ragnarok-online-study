@@ -22,18 +22,22 @@ quests, and explicitly accepts the milestone.
 This keeps the full-game goal in [Goal](docs/project/GOAL.md): maps, monsters,
 story and quests, Traditional Chinese throughout, and persistent progress.
 
-1. Build the custom rAthena map server for the Chapter 1 story slice (0.3.2),
-   check ordinary items on isolated state, then install the slice with a
-   backup.
+1. Verify/build the custom rAthena map server for the Chapter 1 story slice
+   (0.3.2), qualify isolated DB backup/restore and check ordinary items on
+   isolated state, then install the slice with a backup.
 2. Reconcile world content and the 82 open resource gaps, then estimate the
    remaining story work from that list.
 3. Finish the remaining Chinese text and real macOS input.
 4. Qualify coverage, recovery and performance, and hand over with a play
    guide.
 
-The earlier contracts in [Next actions](docs/project/NEXT_ACTIONS.md),
-[Tasks](docs/project/TASKS.md) and [Phases](docs/project/PHASES.md) still
-define this work in detail. Since 2026-11-26 they use the lighter process in
+Active milestone 2 tasks move to
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues). The
+earlier contracts in
+[archived Next actions](docs/project/HISTORY-2026-11-30-NEXT_ACTIONS.md),
+[archived Tasks](docs/project/HISTORY-2026-11-30-TASKS.md) and
+[archived Phases](docs/project/HISTORY-2026-11-30-PHASES.md) still define this
+work in detail. Since 2026-11-26 they use the lighter process in
 [AGENTS](AGENTS.md).
 
 ## Later phase

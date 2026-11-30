@@ -19,11 +19,11 @@ its expected result. Agents should read [AGENTS.md](AGENTS.md) first.
 
 | Planning document | Purpose |
 | --- | --- |
+| [Current status](docs/project/STATUS.md) | Active milestone state, next actions and rules |
 | [Refocus plan](docs/project/REFOCUS-2026-11-26.md) | Current order of work, expected results and progress log |
 | [Goal and feasibility](docs/project/GOAL.md) | Decisions, known facts, uncertainties, candidate sources and initial estimates |
-| [Supervisory phases](docs/project/PHASES.md) | Coordinator verification and end-user acceptance at each gate |
-| [Unfinished task board](docs/project/TASKS.md) | Remaining tasks, dependencies, next actions and acceptance contracts |
-| [Completed work and history](docs/project/HISTORY.md) | Original task dispositions, verification evidence and dated snapshots |
+| [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) | Milestone 1 play bugs (`play-bug`) and milestone 2 tasks (`milestone-2`) |
+| [Completed work and history](docs/project/HISTORY.md) | Recorded decisions, verification evidence and archived pre-refocus boards |
 | [Workflow and Git control](docs/project/WORKFLOW.md) | Stateless handoff, second opinions for risky changes, branches and rollback |
 | [Roadmap](ROADMAP.md) | Active direction and deferred historical work |
 

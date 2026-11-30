@@ -2,10 +2,10 @@
 
 ## Read first
 
-1. [Current status](docs/project/STATUS.md): active task, evidence, blockers and next action.
-   Use the [ASCII project map](docs/project/PROJECT_MAP.md) for remaining work and [History](docs/project/HISTORY.md) for completed records. Status is authoritative for execution/pause state and the next action.
+1. [Current status](docs/project/STATUS.md): active milestone, evidence, blockers and next action.
+   Use the [refocus plan](docs/project/REFOCUS-2026-11-26.md) for the order of work, [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for open tasks, and [History](docs/project/HISTORY.md) for completed records and archived pre-refocus boards. Status is authoritative for execution state and the next action.
 2. [Goal and feasibility](docs/project/GOAL.md): current user decisions and unresolved scope.
-3. Your assigned row in [Tasks](docs/project/TASKS.md), its phase in [Phases](docs/project/PHASES.md), and [Workflow](docs/project/WORKFLOW.md).
+3. Your assigned [GitHub issue](https://github.com/ShemYu/ragnarok-online-study/issues) (or refocus checklist item in [REFOCUS-2026-11-26.md](docs/project/REFOCUS-2026-11-26.md)) and [Workflow](docs/project/WORKFLOW.md). Historical milestone 2 task/phase contracts live in [History](docs/project/HISTORY.md#preserved-snapshots).
 4. Confirm `git status --short`, branch and HEAD before working. Stop and report an unexpected branch or another worker's edits; do not overwrite them.
 
 ## Current scope
@@ -27,7 +27,7 @@
 - Workers own only their dispatched scope. Implementation attempts need separate branches/worktrees; two worktrees do not isolate an app's external database.
 - The coordinator must personally perform the applicable verification before `ready_for_user`. A worker's PASS is a candidate result, not coordinator verification or user acceptance.
 - Update the task row, status, evidence and next action at every meaningful checkpoint. A stateless worker must not need a chat transcript to resume. Keep records short: a few lines with a link to the evidence. Routine steps do not need a new review file.
-- Keep STATUS, PROJECT_MAP and TASKS focused on unfinished work. Move finished records into dated history with their original scoped status and evidence; retain frozen briefs/profiles and pending user acceptance. Follow [documentation maintenance](docs/project/WORKFLOW.md#active-documentation-and-completed-history).
+- Keep STATUS and open issues focused on unfinished work. Move finished records and retired planning boards into dated history with their original scoped status and evidence; retain frozen briefs/profiles. Follow [documentation maintenance](docs/project/WORKFLOW.md#active-documentation-and-completed-history).
 - Before advancing from a completed or coordinator-verified step, commit its owned changes and redacted verification record on its task/coordination branch. Include no-change findings as Markdown evidence; never rely on an uncommitted report or chat alone.
 - Never promote a sample playthrough into proof that all maps, monsters or quests work. Track coverage and remaining gaps explicitly.
 - Notify the user promptly when evidence shows a critical issue may require changing the agreed goal. Explain the evidence, options and scope impact; wait for the user's decision before changing the goal. Continue independent work that preserves it.

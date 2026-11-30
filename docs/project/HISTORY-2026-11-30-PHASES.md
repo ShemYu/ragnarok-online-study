@@ -1,3 +1,16 @@
+# Archived PHASES.md: 2026-11-30
+
+Historical snapshot retired under refocus R5.2 from commit
+`8c4e76122dedcdf090cfbc43565b3ebc1cf7885c`. Use [Status](STATUS.md), the
+[refocus plan](REFOCUS-2026-11-26.md) and
+[GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
+current work. Internal links to the co-archived `TASKS.md` board are updated to
+`HISTORY-2026-11-30-TASKS.md` so relative links remain valid.
+
+Original bytes: 6443; SHA-256: `30ab47debd1f44836098905ccdca6e94c60d88e9c9468f577c42964811db3c15`.
+
+---
+
 # Supervisory phases and end-user gates
 
 **Since 2026-11-26** milestone 1 is playing what exists, and it is accepted when
@@ -5,10 +18,10 @@ the user plays, relaunches and keeps their progress (see the
 [refocus plan](REFOCUS-2026-11-26.md)). The P2–P4 gates below now apply to
 milestone 2. Pairs are needed only for risky changes.
 
-Read [Goal](GOAL.md), [Tasks](TASKS.md), [Workflow](WORKFLOW.md) and [Status](STATUS.md) together. These are staged evidence gates, not a claim that the entire goal already works.
+Read [Goal](GOAL.md), [Tasks](HISTORY-2026-11-30-TASKS.md), [Workflow](WORKFLOW.md) and [Status](STATUS.md) together. These are staged evidence gates, not a claim that the entire goal already works.
 
 The2026-10-25 pause is historical; the active2026-11-04 goal resumes the seven
-expert-audit tasks. The [active task board](TASKS.md)
+expert-audit tasks. The [active task board](HISTORY-2026-11-30-TASKS.md)
 contains unfinished work; [History](HISTORY.md) preserves completed scoped
 records and pending user acceptance. The phase requirements below are unchanged.
 
@@ -41,4 +54,4 @@ Current order: **functionality first**, per the [user decision](reviews/2026-10-
 
 ## First end-user evaluation packet
 
-P0 is a documentation evaluation: [Goal](GOAL.md), the phase table above, [Tasks](TASKS.md), [current status](STATUS.md) and the first paired planning review. No game demonstration is claimed for this gate. P1 must later provide an actual playable demonstration and measured results.
+P0 is a documentation evaluation: [Goal](GOAL.md), the phase table above, [Tasks](HISTORY-2026-11-30-TASKS.md), [current status](STATUS.md) and the first paired planning review. No game demonstration is claimed for this gate. P1 must later provide an actual playable demonstration and measured results.

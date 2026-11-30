@@ -4,8 +4,9 @@ Feasibility review: 2026-10-22. Inspection/design: 2026-10-29. Refocused: 2026-1
 **The goal is now split into two milestones** (user decision, 2026-11-26).
 The [refocus plan](REFOCUS-2026-11-26.md) sets the order of work, and
 [Status](STATUS.md) gives the current action. [History](HISTORY.md) holds
-completed records. The earlier [2026-10-29 plan](NEXT_ACTIONS.md) is kept for
-its milestone 2 contracts.
+completed records. The earlier
+[2026-10-29 plan](HISTORY-2026-11-30-NEXT_ACTIONS.md) is preserved in history
+for its milestone 2 contracts.
 
 ## User decisions
 
