@@ -101,7 +101,11 @@ Linux build, item regressions and release/game acceptance remain open.
   `GOAL.md`, `STATUS.md`, `WORKFLOW.md` and `REFOCUS-2026-11-26.md`, with task
   tracking moved to
   [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues)
-  (milestone 2 issue drafts staged in [R5.1-ISSUE-DRAFTS.md](R5.1-ISSUE-DRAFTS.md)).
+  (milestone 2 issues
+  [#1](https://github.com/ShemYu/ragnarok-online-study/issues/1),
+  [#2](https://github.com/ShemYu/ragnarok-online-study/issues/2) and
+  [#3](https://github.com/ShemYu/ragnarok-online-study/issues/3) published on
+  2026-11-30 under [R5.1](R5.1-ISSUE-DRAFTS.md)).
 
 ## Preserved snapshots
 
@@ -123,10 +127,13 @@ Linux build, item regressions and release/game acceptance remain open.
   P0–P4 gate table archived under R5.2.
 
 Each snapshot records its source commit and (where archived for board cleanup)
-original full-file hash/size. Relative links remain valid because the files
-stay in the same directory. Historical instructions and worker states are
-snapshots, not current actions. Dated reviews, frozen briefs/profiles and all
-source commits are preserved.
+original full-file hash/size. Relative links within the newly archived
+`HISTORY-2026-11-30-*.md` boards remain valid in the same directory; older
+immutable snapshots (`HISTORY-2026-10-25-*.md`, `HISTORY-2026-11-04-STATUS.md`
+and `HISTORY-2026-11-05-STATUS.md`) are preserved verbatim and still reference
+the pre-refocus board names now archived as `HISTORY-2026-11-30-*.md`.
+Historical instructions and worker states are snapshots, not current actions.
+Dated reviews, frozen briefs/profiles and all source commits are preserved.
 
 Use [Status](STATUS.md), the [refocus plan](REFOCUS-2026-11-26.md) and
 [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues) for
