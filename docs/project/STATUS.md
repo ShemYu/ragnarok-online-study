@@ -1,6 +1,6 @@
 # Current status — milestone 1: play what exists
 
-Updated: 2026-11-30 JST.
+Updated: 2026-12-25 JST (R7.1 verified 2026-12-03, landed on `main`).
 
 **The goal is split into two milestones** (user decision, 2026-11-26). This
 replaces the 2026-11-05 pause.
@@ -33,18 +33,25 @@ decision. Open play bugs and milestone 2 tasks live in
 - **Chinese.** The existing overlays stay enabled. Item and skill names, the
   Carocc pilot and the Navigation/Quest UI are verified within their scope.
   Full game text and real macOS input belong to milestone 2.
-- **Custom story (milestone 2).** The 0.3.2 Chapter 1 story source (`3931f8f`)
-  already has both full binaries (stock/unpatched and patched) compiled in the
-  4 GiB Linux/arm64 build VM, and both immutable images and original-library
-  loaders offline-qualified on 2026-11-04/2026-11-05
-  ([Root record](reviews/2026-11-04-T10.010.004-root.md#image-pair-and-original-loaders-personally-qualified)).
-  Read-only R7.1 preflight on 2026-11-30 confirmed those compiled binaries and
-  qualified immutable images still match their recorded pins on disk (no
-  rebuild needed). Refocus R7.1
-  ([#1](https://github.com/ShemYu/ragnarok-online-study/issues/1)) next
-  qualifies isolated DB backup/restore, patched map-server startup and
-  ordinary-item A/B checks. Its release gate (`efa9af82`) and reward/save
-  analysis (`a75eeb2e`) are integrated as source only.
+- **Custom story (milestone 2).** **Refocus R7.1
+  ([#1](https://github.com/ShemYu/ragnarok-online-study/issues/1)) is PASS and
+  independently verified** (preceded by dual-model 2026-11-30 pre-execution
+  safety audits and audited by a cold-start second-model verifier; see
+  [2026-12-03 R7.1 verification record](reviews/2026-12-03-R7.1-isolated-ab.md)).
+  After taking and inspecting a fresh full backup of the active personal world
+  (`ro4`, `online=0`), isolated execution verified: 73-table Renewal DB
+  backup/restore round-trips (`S0`–`S5` plus automatic pre-restore safety
+  dump), Stock (`74803e5c...` / `179180f8...`) vs Patched `0.3.2`
+  (`0a1489f9...` / `0829d7a8...`) `map-server` startup (`1265` maps, identical
+  baseline errors, both image tags preserved), real-client ordinary-item A/B
+  parity (pickup, stacking, full bag, equipment, save/re-entry), and
+  Patched-only `ros_ch1_coin_capacity()` read-only purity across all 4 boundary
+  states, with the personal world verified untouched (matched `settings.json`,
+  sampled read-only SQL, and runtime container/PID/listener projections).
+  **Isolated R7.2** is now unblocked; Issue
+  [#1](https://github.com/ShemYu/ragnarok-online-study/issues/1) stays open for
+  R7.2. Its release gate (`efa9af82`) and reward/save analysis (`a75eeb2e`)
+  remain integrated as source only.
 - **Review queue cleared, old boards archived, and GitHub issues live.** Under
   R4.1, **0 unreviewed `ready_for_user` records remain**: on 2026-11-30 the
   owner approved Option 2, closing all 89 historical rows as superseded by the
@@ -70,9 +77,11 @@ decision. Open play bugs and milestone 2 tasks live in
 1. **R6 (milestone 1):** take an app backup, play, and file each bug on
    [GitHub Issues](https://github.com/ShemYu/ragnarok-online-study/issues)
    using the `play-bug` template.
-2. **R7 (milestone 2, in parallel, [#1](https://github.com/ShemYu/ragnarok-online-study/issues/1)):**
-   qualify isolated DB backup/restore, patched map-server startup and
-   ordinary-item A/B checks using the verified local 0.3.2 binaries and images.
+2. **R7.2 (milestone 2, in parallel, [#1](https://github.com/ShemYu/ragnarok-online-study/issues/1)):**
+   R7.1 is PASS and independently verified, unblocking **isolated R7.2**
+   (install and verify the `0.3.2` Chapter 1 story slice on isolated state,
+   then into the personal game only after a fresh app backup and owner
+   approval); `#1` remains open for R7.2.
 3. **Milestone 2 tracking:** work through
    [#2](https://github.com/ShemYu/ragnarok-online-study/issues/2) (world
    content / 82 resource gaps) and
